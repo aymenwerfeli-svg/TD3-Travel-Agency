@@ -6,7 +6,7 @@ import Destinations from "./components/Destinations/Destinations";
 import Apropos from "./components/Apropos/Apropos";
 import Contact from "./components/Contact/Contact";
 import Reservation from "./components/Reservation/Reservation";
-import Login from "./components/login/login";
+import Login from "./components/Login/Login";
 import Footer from "./components/Footer/Footer";
 
 function App() {

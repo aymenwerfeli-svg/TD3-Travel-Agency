@@ -99,3 +99,54 @@
     border: 1px solid #bbf7d0;
     border-radius: 8px;
   }
+
+  .serverError {
+    margin: 0 0 18px;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    color: #b91c1c;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+  }
+
+  .button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .tab {
+    flex: 1;
+    padding: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #475569;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+
+  .tabActive {
+    color: #ffffff;
+    background: #17405c;
+    border-color: #17405c;
+  }
+
+  .userInfo {
+    margin: 0 0 20px;
+    padding: 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    color: #1e293b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
